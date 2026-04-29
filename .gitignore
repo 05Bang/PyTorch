@@ -1,2 +1,6 @@
 __pycache__
 .ipynb_checkpoints
+
+# CrewAI 뉴스 브리핑 봇
+news_briefing/.env
+news_briefing/output/
